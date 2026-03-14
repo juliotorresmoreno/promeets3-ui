@@ -8,5 +8,9 @@
   "main": "./workers/app.ts",
   "compatibility_flags": [
     "nodejs_compat"
-  ]
+  ],
+  "route": {
+    "pattern": "https://pro-meets.com/*",
+    "zone_id": "75dce880ed516a18600286c59c4ae801"
+  }
 }
